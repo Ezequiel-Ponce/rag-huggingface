@@ -1,0 +1,10 @@
+{
+    "fecha": "2026-11-26T17:39:03",
+    "modelo": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "fragmentos_vectorizados": 4,
+    "forma_matriz": [
+        4,
+        384
+    ],
+    "resultado": "CORRECTO"
+}

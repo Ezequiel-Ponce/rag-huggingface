@@ -1,0 +1,42 @@
+[
+    {
+        "fecha": "2026-12-01T17:45:20",
+        "pregunta": "hola",
+        "respuesta": "No encuentro información suficiente en los documentos para responder.",
+        "fuentes": []
+    },
+    {
+        "fecha": "2026-12-01T17:46:57",
+        "pregunta": "que es medida",
+        "respuesta": "No encuentro información suficiente en los documentos para responder.",
+        "fuentes": []
+    },
+    {
+        "fecha": "2026-12-01T17:47:37",
+        "pregunta": "rag",
+        "respuesta": "RAG",
+        "fuentes": [
+            {
+                "id": 1,
+                "documento": "introduccion_rag.pdf",
+                "pagina": 1,
+                "similitud": 0.4401,
+                "texto": "Introduccion a RAG\n\n\nRAG significa Retrieval-Augmented Generation. Es una arquitectura que combina\nrecuperacion de informacion con generacion de texto.\n\nSu objetivo es mejorar las respuestas de un modelo de lenguaje utilizando documentos\nexternos.\n\nUn sistema RAG puede consultar manuales, informes, documentacion tecnica y otras\nfuentes de conocimiento."
+            }
+        ]
+    },
+    {
+        "fecha": "2026-12-01T17:47:59",
+        "pregunta": "rag",
+        "respuesta": "RAG",
+        "fuentes": [
+            {
+                "id": 1,
+                "documento": "introduccion_rag.pdf",
+                "pagina": 1,
+                "similitud": 0.4401,
+                "texto": "Introduccion a RAG\n\n\nRAG significa Retrieval-Augmented Generation. Es una arquitectura que combina\nrecuperacion de informacion con generacion de texto.\n\nSu objetivo es mejorar las respuestas de un modelo de lenguaje utilizando documentos\nexternos.\n\nUn sistema RAG puede consultar manuales, informes, documentacion tecnica y otras\nfuentes de conocimiento."
+            }
+        ]
+    }
+]
